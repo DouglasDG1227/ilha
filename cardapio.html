@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link 
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Yellowtail&display=swap" 
+        rel="stylesheet">
+    <link rel="stylesheet" href="./styles/style.css">
+    <script src="script.js" defer></script>
+    <title>Document</title>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <section>
+            <img src="./img/logotrans.png" alt="Logo Ilha do Paraíso">
+            <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+            <nav class="navbar">
+                <a href="./index.html">Home</a>
+                <a href="./cardapio.html">Cardápio</a>
+                <a href="./index.html#portifolio">Portfólio</a>
+                <a href="./passeio.html">Passeio das 9 Ilhas</a>
+                <a href="./day-use.html">Day Use</a>
+                <a href="./index.html#reservar">Reservar</a>
+            </nav>
+        </section>
+    </header>
+
+    <section class="cardapio-restaurante" id="cardapio">
+        <div class="cardapio-container">
+            <h2>Cardápio do Restaurante</h2>
+            <p>Sabores que acompanham sua experiência na Ilha do Paraíso</p>
+
+            <!-- Botões de Filtro -->
+            <div class="menu-filtros">
+                <button class="filtro-btn active" data-categoria="todos">Todos</button>
+                <button class="filtro-btn" data-categoria="porcoes">Porções</button>
+                <button class="filtro-btn" data-categoria="caldinho">Caldinho</button>
+                <button class="filtro-btn" data-categoria="bebidas">Bebidas</button>
+                <button class="filtro-btn" data-categoria="petiscos">Petiscos</button>
+                <button class="filtro-btn" data-categoria="cervejas">Cervejas</button>
+                <button class="filtro-btn" data-categoria="refeicoes">Refeições</button>
+                <button class="filtro-btn" data-categoria="drinks">Drinks</button>
+                <button class="filtro-btn" data-categoria="parmegianas">Parmegianas</button>
+                <button class="filtro-btn" data-categoria="vinhos">Vinhos</button>
+                <button class="filtro-btn" data-categoria="destilados">Destilados</button>
+            </div>
+
+            <div class="menu-categorias">
+                <div class="categoria show" data-categoria="porcoes">
+                    <img src="./img/menu/batata.png">
+                    <h3>Porções</h3>
+                    <ul>
+                        <li>Arroz — R$10,00</li>
+                        <li>Feijão — R$12,00</li>
+                        <li>Pirão — R$12,00</li>
+                        <li>Purê — R$12,00</li>
+                        <li>Batata frita — R$20,00</li>
+                        <li>Vinagrete — R$7,00</li>
+                    </ul>
+                </div>
+
+                <div class="categoria show" data-categoria="caldinho">
+                    <img src="./img/menu/caldinho.png">
+                    <h3>Caldinho</h3>
+                    <ul>
+                        <li>Feijão — R$8,00</li>
+                        <li>Camarão — R$10,00</li>
+                        <li>Sururu — R$8,00</li>
+                    </ul>
+                </div>
+
+                <div class="categoria show" data-categoria="bebidas">
+                    <img src="./img/menu/bebidas.png">
+                    <h3>Bebidas</h3>
+                    <ul>
+                        <li>Refrigerante lata — R$6,00</li>
+                        <li>Água c/ gás — R$6,00</li>
+                        <li>Água s/ gás — R$5,00</li>
+                        <li>Coco verde — R$7,00</li>
+                        <li>Schweppes — R$7,00</li>
+                        <li>Red Bull — R$15,00</li>
+                        <li>Suco copo (polpa) — R$8,00</li>
+                    </ul>
+                </div>
+
+                <div class="categoria show" data-categoria="petiscos">
+                    <img src="./img/menu/petiscos.png">
+                    <h3>Petiscos</h3>
+                    <ul>
+                        <li>Agulhinha porção — R$44,00</li>
+                        <li>Camarão crocante — R$80,00</li>
+                        <li>Camarão acebolado — R$80,00</li>
+                        <li>Camarão ao tomate — R$80,00</li>
+                        <li>Isca de frango — R$50,00</li>
+                        <li>Isca de peixe — R$65,00</li>
+                        <li>Carne de sol c/ fritas — R$65,00</li>
+                        <li>Pastel porção (8 und) — R$29,00</li>
+                        <li>Patola (12 und) — R$70,00</li>
+                        <li>Peixe frito PD — R$75,00</li>
+                        <li>Sururu no coco — R$60,00</li>
+                    </ul>
+                </div>
+
+                <div class="categoria show" data-categoria="cervejas">
+                    <img src="./img/menu/cervejas.png">
+                    <h3>Cervejas</h3>
+                    <ul>
+                        <li>Skol — R$8,00</li>
+                        <li>Itaipava — R$8,00</li>
+                        <li>Devassa — R$8,00</li>
+                        <li>Heineken long neck — R$13,00</li>
+                        <li>Budweiser long neck — R$12,00</li>
+                        <li>Heineken 600ml — R$22,00</li>
+                        <li>Brahma zero — R$8,00</li>
+                        <li>Heineken zero — R$13,00</li>
+                        <li>Império long neck — R$12,00</li>
+                    </ul>
+                </div>
+
+                <div class="categoria show" data-categoria="refeicoes">
+                    <img src="./img/menu/refeicao.png">
+                    <h3>Refeições</h3>
+                    <ul>
+                        <li>Peixada ao coco — R$100,00</li>
+                        <li>Peixada regional — R$100,00</li>
+                        <li>Peixe ao molho de tomate — R$100,00</li>
+                        <li>Peixe ao molho de camarão — R$130,00</li>
+                        <li>Peixe frito — R$100,00</li>
+                        <li>Tilápia inteira — R$90,00</li>
+                        <li>Camarão ao coco — R$110,00</li>
+                        <li>Camarão ao tomate — R$110,00</li>
+                        <li>Camarão frito — R$110,00</li>
+                        <li>Picanha — R$140,00</li>
+                        <li class="destaque">Ilha do Paraíso (Prato da casa) — R$100,00 🌟</li>
+                    </ul>
+                </div>
+
+                <div class="categoria show" data-categoria="drinks">
+                    <img src="./img/menu/drinks.png">
+                    <h3>Drinks</h3>
+                    <ul>
+                        <li>Caipirinha — R$15,00</li>
+                        <li>Caipirosca — R$20,00</li>
+                        <li>Caipifruta — R$25,00</li>
+                        <li>Coquetel de frutas — R$25,00</li>
+                        <li>Coquetel no abacaxi — R$25,00</li>
+                        <li>Drink Dreams — R$30,00</li>
+                        <li>Espanhola — R$25,00</li>
+                        <li>Gin tônica — R$30,00</li>
+                        <li>Cozumel — R$25,00</li>
+                    </ul>
+                </div>
+
+                <div class="categoria show" data-categoria="parmegianas">
+                    <img src="./img/menu/parmegiana.png">
+                    <h3>Parmegianas</h3>
+                    <ul>
+                        <li>Peixe — R$100,00</li>
+                        <li>Frango — R$100,00</li>
+                        <li>Camarão — R$120,00</li>
+                        <li>Carne — R$120,00</li>
+                    </ul>
+                </div>
+
+                <div class="categoria show" data-categoria="vinhos">
+                    <img src="./img/menu/vinho.png">
+                    <h3>Vinhos</h3>
+                    <ul>
+                        <li>Taça — R$15,00</li>
+                        <li>Pérgola (garrafa) — R$50,00</li>
+                        <li>Quinta do Morgado (garrafa) — R$45,00</li>
+                    </ul>
+                </div>
+
+                <div class="categoria show" data-categoria="destilados">
+                    <img src="./img/menu/destilados.png">
+                    <h3>Destilados</h3>
+                    <ul>
+                        <li>Dose 51 — R$7,00</li>
+                        <li>Dose Pitú — R$7,00</li>
+                        <li>Dose cachaça especial — R$10,00</li>
+                        <li>Dose Old Parr — R$25,00</li>
+                        <li>Dose Teacher's — R$18,00</li>
+                        <li>Dose Red Label — R$20,00</li>
+                        <li>Dose Black Label — R$25,00</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-logo">
+                <img src="./img/logotrans.png" alt="Logo Ilha do Paraíso">
+                <p>Viva momentos inesquecíveis nas 9 Ilhas de Alagoas</p>
+            </div>
+            <div class="footer-links">
+                <h4>Links úteis</h4>
+                <ul>
+                    <li><a href="/index.html#home">Home</a></li>
+                    <li><a href="/index.html#portifolio">Portfólio</a></li>
+                    <li><a href="/index.html#passeio">Passeios</a></li>
+                    <li><a href="cardapio.html">Cardápio</a></li>
+                    <li><a href="/index.html#reservar">Reservar</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contato">
+                <h4>Contato</h4>
+                <p>📍 Alagoas, Brasil</p>
+                <p>📞 (82) 9351-1294</p>
+                <p>📷 @ilhadoparaisorestof</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 Ilha do Paraíso
+
+</body>
+
+</html>
